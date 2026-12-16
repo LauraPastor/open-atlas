@@ -14,8 +14,43 @@
             "cta": "Comienza a explorar"
         }
     },
-    "prehistory": {
-        "title": "Prehistoria",
-        "subtitle": "Explora el viaje de la humanidad antes de la historia escrita."
+    "subjects": {
+        "eyebrow": "La colección",
+        "title": "Explora el conocimiento humano",
+        "description": "Descubre las disciplinas que nos ayudan a comprender nuestro pasado, nuestro presente y el mundo que nos rodea.",
+        "explore": "Explorar",
+        "comingSoon": "Próximamente",
+        "prehistory": {
+            "title": "Prehistoria",
+            "description": "Desde los orígenes de la humanidad hasta el surgimiento de las primeras civilizaciones."
+        },
+        "ancientCivilisations": {
+            "title": "Civilizaciones antiguas",
+            "description": "Descubre las sociedades que sentaron las bases de nuestro mundo moderno."
+        },
+        "history": {
+            "title": "Historia",
+            "description": "Explora los acontecimientos, personajes y transformaciones que dieron forma a nuestro mundo."
+        },
+        "artHistory": {
+            "title": "Historia del arte",
+            "description": "Descubre la creatividad humana a través de los movimientos artísticos, las obras maestras y su contexto histórico."
+        },
+        "philosophy": {
+            "title": "Filosofía",
+            "description": "Explora los grandes pensadores, preguntas e ideas que han marcado el pensamiento humano."
+        },
+        "economics": {
+            "title": "Economía",
+            "description": "Comprende cómo las sociedades organizan los recursos, la riqueza y el intercambio."
+        },
+        "mathematics": {
+            "title": "Matemáticas",
+            "description": "Descubre los patrones, las estructuras y la lógica del mundo que nos rodea."
+        },
+        "geography": {
+            "title": "Geografía",
+            "description": "Explora los paisajes físicos y humanos que dan forma a nuestro mundo."
+        }
     }
 }

@@ -1,7 +1,8 @@
 {
     "navigation": {
         "home": "Home",
-        "prehistory": "Prehistory"
+        "prehistory": "Prehistory",
+        "history": "History"
     },
     "home": {
         "title": "Explore the world of knowledge",
@@ -16,8 +17,43 @@
             "imageCaption": "Exploring our shared human heritage"
         }
     },
-    "prehistory": {
-        "title": "Prehistory",
-        "subtitle": "Explore humanity's journey before written history."
+    "subjects": {
+        "eyebrow": "The collection",
+        "title": "Explore human knowledge",
+        "description": "Discover the disciplines that help us understand our past, our present and the world around us.",
+        "explore": "Explore",
+        "comingSoon": "Coming soon",
+        "prehistory": {
+            "title": "Prehistory",
+            "description": "From the origins of humanity to the emergence of the first civilisations."
+        },
+        "ancientCivilisations": {
+            "title": "Ancient Civilisations",
+            "description": "Discover the societies that laid the foundations of our modern world."
+        },
+        "history": {
+            "title": "History",
+            "description": "Explore the events, people and transformations that shaped our world."
+        },
+        "artHistory": {
+            "title": "History of Art",
+            "description": "Discover human creativity through artistic movements, masterpieces and their historical context."
+        },
+        "philosophy": {
+            "title": "Philosophy",
+            "description": "Explore the great thinkers, questions and ideas that have shaped human thought."
+        },
+        "economics": {
+            "title": "Economics",
+            "description": "Understand how societies organise resources, wealth and exchange."
+        },
+        "mathematics": {
+            "title": "Mathematics",
+            "description": "Discover the patterns, structures and logic behind the world around us."
+        },
+        "geography": {
+            "title": "Geography",
+            "description": "Explore the physical and human landscapes that shape our world."
+        }
     }
 }

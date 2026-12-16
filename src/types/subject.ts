@@ -1,6 +1,6 @@
-export type Subject = {
-  id: string
-  title: string
-  description: string
-  eyebrow: string
+export interface Subject {
+  id: string;
+  image: string;
+  path: string;
+  available: boolean;
 }
