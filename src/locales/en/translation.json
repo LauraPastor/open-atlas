@@ -6,7 +6,15 @@
     "home": {
         "title": "Explore the world of knowledge",
         "subtitle": "Discover history, art, philosophy, science and more.",
-        "explore": "Start exploring"
+        "explore": "Start exploring",
+        "hero": {
+            "eyebrow": "An atlas of human knowledge",
+            "title": "Explore the connections that shape our world.",
+            "description": "Journey through history, art, philosophy, science and beyond. Discover the ideas, people and events that have shaped human civilisation.",
+            "cta": "Start exploring",
+            "imageAlt": "Classical marble sculpture",
+            "imageCaption": "Exploring our shared human heritage"
+        }
     },
     "prehistory": {
         "title": "Prehistory",

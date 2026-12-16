@@ -6,7 +6,13 @@
     "home": {
         "title": "Explora el mundo del conocimiento",
         "subtitle": "Descubre la historia, el arte, la filosofía, la ciencia y mucho más.",
-        "explore": "Empieza a explorar"
+        "explore": "Empieza a explorar",
+        "hero": {
+            "eyebrow": "Un mundo de conocimiento",
+            "title": "Explora las conexiones que dan forma a nuestro mundo.",
+            "description": "Descubre conocimientos a través del tiempo, las culturas y las disciplinas. Desde nuestros orígenes prehistóricos hasta las ideas que siguen dando forma a nuestro futuro.",
+            "cta": "Comienza a explorar"
+        }
     },
     "prehistory": {
         "title": "Prehistoria",
