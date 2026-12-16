@@ -1,0 +1,15 @@
+{
+    "navigation": {
+        "home": "Home",
+        "prehistory": "Prehistory"
+    },
+    "home": {
+        "title": "Explore the world of knowledge",
+        "subtitle": "Discover history, art, philosophy, science and more.",
+        "explore": "Start exploring"
+    },
+    "prehistory": {
+        "title": "Prehistory",
+        "subtitle": "Explore humanity's journey before written history."
+    }
+}
