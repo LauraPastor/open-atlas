@@ -1,1 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
 @import "tailwindcss";
+
+@theme {
+    --color-paper: #F7F5EF;
+    --color-ink: #252823;
+    --color-muted: #77796F;
+    --color-accent: #A45C40;
+    --color-line: #E0DDD4;
+
+    --font-display: "Playfair Display", Georgia, serif;
+    --font-body: "DM Sans", sans-serif;
+}
+
+@layer base {
+    body {
+        @apply bg-paper text-ink font-body antialiased;
+    }
+}
