@@ -17,4 +17,24 @@
     body {
         @apply bg-paper text-ink font-body antialiased;
     }
+
+    :focus-visible {
+        outline: 2px solid var(--color-accent);
+        outline-offset: 4px;
+    }
+
+    ::selection {
+        background-color: var(--color-accent);
+        color: var(--color-paper);
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 }

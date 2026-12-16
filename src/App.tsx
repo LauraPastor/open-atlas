@@ -1,22 +1,29 @@
 import { Routes, Route } from 'react-router'
 
-import Header from './components/layout/Header'
+import MainLayout from './components/layout/MainLayout'
+
 import HomePage from './pages/HomePage'
 import PrehistoryPage from './pages/PrehistoryPage'
 import HistoryPage from './pages/HistoryPage'
+import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
   return (
-    <>
-      <Header />
+    <Routes>
 
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="*" element={<h1>404 Not Found</h1>} />
-        <Route path="/prehistory" element={<PrehistoryPage />} />
+      <Route element={<MainLayout />}>
+
+        <Route index element={<HomePage />} />
+
+        <Route
+          path="prehistory"
+          element={<PrehistoryPage />}
+        />
         <Route path="/history" element={<HistoryPage />} />
-      </Routes>
-    </>
+
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
   )
 }
 
