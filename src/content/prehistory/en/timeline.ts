@@ -41,6 +41,7 @@ export const timelineEvents: TimelineEvent[] = [
       "A small limestone figurine representing one of the best-known examples of Palaeolithic portable art.",
     category: "artefact",
     periodId: "period-001",
+    image: "/images/prehistory/venus-of-willendorf.jpg",
   },
   {
     id: "emergence-agriculture",
