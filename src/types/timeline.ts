@@ -3,7 +3,8 @@ export type TimelineCategory =
   | "event"
   | "discovery"
   | "artefact"
-  | "person";
+  | "person"
+  | "monument";
 
 export type TimelineFilter = "all" | TimelineCategory;
 

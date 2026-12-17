@@ -42,4 +42,10 @@ export const timelineCategories: Record<TimelineCategory, CategoryConfig> = {
     badgeClass: "bg-violet-100 text-violet-900",
     markerClass: "bg-violet-700",
   },
+  monument: {
+    label: "Monument",
+    pluralLabel: "Monuments",
+    badgeClass: "bg-pink-100 text-pink-900",
+    markerClass: "bg-pink-700",
+  },
 };
