@@ -1,7 +1,10 @@
 {
     "navigation": {
         "home": "Inicio",
-        "prehistory": "Prehistoria"
+        "explore": "Explorar",
+        "about": "Acerca de",
+        "menu": "Menú",
+        "closeMenu": "Cerrar menú"
     },
     "home": {
         "title": "Explora el mundo del conocimiento",
@@ -13,6 +16,17 @@
             "description": "Descubre conocimientos a través del tiempo, las culturas y las disciplinas. Desde nuestros orígenes prehistóricos hasta las ideas que siguen dando forma a nuestro futuro.",
             "cta": "Comienza a explorar"
         }
+    },
+    "footer": {
+        "description": "Un atlas del conocimiento humano. Explora las ideas, los descubrimientos y los acontecimientos que han dado forma a nuestro mundo.",
+        "missionTitle": "Nuestra misión",
+        "mission": "Hacer que el conocimiento sea accesible, esté conectado y resulte atractivo para las mentes curiosas.",
+        "tagline": "Conocimiento para todos."
+    },
+    "notFound": {
+        "title": "Territorio inexplorado",
+        "description": "Incluso los grandes exploradores pierden el rumbo alguna vez. La página que buscas no existe.",
+        "backHome": "Volver al atlas"
     },
     "subjects": {
         "eyebrow": "La colección",

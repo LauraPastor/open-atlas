@@ -1,8 +1,10 @@
 {
     "navigation": {
         "home": "Home",
-        "prehistory": "Prehistory",
-        "history": "History"
+        "explore": "Explore",
+        "about": "About",
+        "menu": "Menu",
+        "closeMenu": "Close menu"
     },
     "home": {
         "title": "Explore the world of knowledge",
@@ -16,6 +18,17 @@
             "imageAlt": "Classical marble sculpture",
             "imageCaption": "Exploring our shared human heritage"
         }
+    },
+    "footer": {
+        "description": "An atlas of human knowledge. Explore the ideas, discoveries and events that have shaped our world.",
+        "missionTitle": "Our mission",
+        "mission": "Making knowledge accessible, interconnected and engaging for curious minds.",
+        "tagline": "Knowledge for everyone."
+    },
+    "notFound": {
+        "title": "Uncharted territory",
+        "description": "Even the greatest explorers sometimes lose their way. The page you're looking for doesn't exist.",
+        "backHome": "Return to the atlas"
     },
     "subjects": {
         "eyebrow": "The collection",
