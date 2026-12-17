@@ -5,6 +5,8 @@ export type TimelineCategory =
   | "artefact"
   | "person";
 
+export type TimelineFilter = "all" | TimelineCategory;
+
 export interface TimelineEvent {
   id: string;
   title: string;
