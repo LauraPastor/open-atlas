@@ -67,8 +67,8 @@ function Timeline({ events }: TimelineProps) {
             />
 
             <p className="text-muted text-sm mt-4" aria-live="polite">
-                {filteredEvents.length}{' '}
-                {filteredEvents.length === 1 ? 'entry' : 'entries'}
+                Showing {filteredEvents.length} of {events.length}{' '}
+                {events.length === 1 ? 'entry' : 'entries'}.
             </p>
 
             <div className="grid grid-cols-1
