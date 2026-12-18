@@ -1,7 +1,6 @@
+import { Link } from 'react-router'
 import type { TimelineEvent } from '../../../types/timeline'
-
 import { timelineCategories } from '../../../data/timelineCategories'
-
 import { formatHistoricalRange } from '../../../utils/formatHistoricalDate'
 
 interface TimelineDetailsProps {
@@ -56,6 +55,15 @@ function TimelineDetails({ event }: TimelineDetailsProps) {
             <p className="text-muted leading-relaxed mt-6">
                 {event.description}
             </p>
+            {event.path && (
+                <Link
+                    to={event.path}
+                    className="inline-block text-accent font-medium
+      text-sm mt-6 hover:underline"
+                >
+                    Explore more →
+                </Link>
+            )}
 
         </article>
     )

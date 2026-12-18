@@ -7,6 +7,8 @@ import Timeline from '../components/educational/timeline/Timeline'
 import { periods } from '../content/prehistory/en/periods'
 import { timelineEvents } from '../content/prehistory/en/timeline'
 
+import PeriodNavigation from '../components/educational/periods/PeriodNavigation'
+
 import NotFoundPage from './NotFoundPage'
 
 function PrehistoryPeriodPage() {
@@ -43,6 +45,12 @@ function PrehistoryPeriodPage() {
                     <Timeline events={relatedEvents} />
                 </section>
             )}
+            <PeriodNavigation
+                periods={periods}
+                currentPeriodId={period.id}
+                basePath="/prehistory"
+                subjectTitle="Prehistory"
+            />
         </PeriodLayout>
     )
 }
