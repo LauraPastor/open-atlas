@@ -58,7 +58,7 @@ function Timeline({ events }: TimelineProps) {
     }
 
     return (
-        <div>
+        <div className="mb-12">
 
             <TimelineFilters
                 categories={categories}
