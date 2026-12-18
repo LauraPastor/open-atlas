@@ -9,6 +9,9 @@ import { timelineEvents } from '../content/prehistory/en/timeline'
 
 import PeriodNavigation from '../components/educational/periods/PeriodNavigation'
 
+import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
+import { artefacts } from '../content/prehistory/en/artefacts'
+
 import NotFoundPage from './NotFoundPage'
 
 function PrehistoryPeriodPage() {
@@ -28,6 +31,10 @@ function PrehistoryPeriodPage() {
             event.category !== 'period',
     )
 
+    const relatedArtefacts = artefacts.filter(
+        (artefact) => artefact.periodId === period.id,
+    )
+
     return (
         <PeriodLayout
             period={period}
@@ -43,6 +50,17 @@ function PrehistoryPeriodPage() {
                     />
 
                     <Timeline events={relatedEvents} />
+                </section>
+            )}
+            {relatedArtefacts.length > 0 && (
+                <section>
+                    <SectionHeading
+                        eyebrow="Material culture"
+                        title="Artefacts"
+                        description={`Discover archaeological objects associated with the ${period.title}.`}
+                    />
+
+                    <ArtefactGallery artefacts={relatedArtefacts} />
                 </section>
             )}
             <PeriodNavigation
