@@ -17,13 +17,14 @@ function SubjectCard({ subject }: SubjectCardProps) {
 
       {/* Image */}
       <div className="relative aspect-[4/3] overflow-hidden bg-line">
-
-        <img
-          src={subject.image}
-          alt=""
-          loading="lazy"
-          className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-        />
+        <Link to={subject.available ? subject.path : '#'} className="absolute inset-0">
+          <img
+            src={subject.image}
+            alt=""
+            loading="lazy"
+            className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+          />
+        </Link>
 
         {!subject.available && (
           <span className="absolute top-4 right-4 bg-paper text-ink text-xs px-3 py-2">
