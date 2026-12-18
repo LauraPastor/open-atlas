@@ -1,0 +1,50 @@
+import { useParams } from 'react-router'
+
+import PeriodLayout from '../components/layout/PeriodLayout'
+import SectionHeading from '../components/common/SectionHeading'
+import Timeline from '../components/educational/timeline/Timeline'
+
+import { periods } from '../content/prehistory/en/periods'
+import { timelineEvents } from '../content/prehistory/en/timeline'
+
+import NotFoundPage from './NotFoundPage'
+
+function PrehistoryPeriodPage() {
+    const { periodSlug } = useParams()
+
+    const period = periods.find(
+        (period) => period.slug === periodSlug,
+    )
+
+    if (!period) {
+        return <NotFoundPage />
+    }
+
+    const relatedEvents = timelineEvents.filter(
+        (event) =>
+            event.periodId === period.id &&
+            event.category !== 'period',
+    )
+
+    return (
+        <PeriodLayout
+            period={period}
+            subjectTitle="Prehistory"
+            basePath="/prehistory"
+        >
+            {relatedEvents.length > 0 && (
+                <section>
+                    <SectionHeading
+                        eyebrow="Through the ages"
+                        title="Key Historical Developments"
+                        description={`Explore significant developments associated with the ${period.title}.`}
+                    />
+
+                    <Timeline events={relatedEvents} />
+                </section>
+            )}
+        </PeriodLayout>
+    )
+}
+
+export default PrehistoryPeriodPage
