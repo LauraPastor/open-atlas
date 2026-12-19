@@ -63,7 +63,7 @@ function EvolutionTimeline({ species }: EvolutionTimelineProps) {
                 </div>
 
                 {/* Species rows */}
-                <div className="space-y-6">
+                <div>
                     {sortedSpecies.map((item) => {
                         const endYear = item.endYear ?? maxYear
 
@@ -82,8 +82,8 @@ function EvolutionTimeline({ species }: EvolutionTimelineProps) {
                         const dateRange = `${formatHistoricalDate(
                             item.startYear,
                         )} – ${item.endYear === null
-                                ? 'Present'
-                                : formatHistoricalDate(item.endYear)
+                            ? 'Present'
+                            : formatHistoricalDate(item.endYear)
                             }`
 
                         return (
@@ -102,11 +102,26 @@ function EvolutionTimeline({ species }: EvolutionTimelineProps) {
                                     </p>
                                 </div>
 
-                                <div className="relative h-7 bg-line/30">
+                                <div className="relative h-16 flex items-center bg-line/30">
+                                    {/* Vertical grid lines */}
+                                    {ticks.map((year) => (
+                                        <div
+                                            key={year}
+                                            aria-hidden="true"
+                                            className="absolute h-full border-l border-line"
+                                            style={{
+                                                left: `${calculatePercentage(
+                                                    year === 0 ? maxYear : year,
+                                                    minYear,
+                                                    maxYear,
+                                                )}%`,
+                                            }}
+                                        />
+                                    ))}
                                     <div
                                         title={`${item.name}: ${dateRange}`}
                                         aria-hidden="true"
-                                        className={`absolute h-full rounded-sm
+                                        className={`absolute h-7 rounded-sm
                                             ${item.endYear === null
                                                 ? 'bg-emerald-700'
                                                 : 'bg-accent'
