@@ -7,6 +7,7 @@ import PeriodGrid from '../components/educational/periods/PeriodGrid'
 import { periods } from '../content/prehistory/en/periods'
 import EvolutionExplorer from '../components/educational/evolution/EvolutionExplorer'
 import { hominins } from '../content/prehistory/en/hominins'
+import EvolutionTimeline from '../components/educational/evolution/EvolutionTimeline'
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import { artefacts } from '../content/prehistory/en/artefacts'
 
@@ -47,6 +48,22 @@ function PrehistoryPage() {
                     their evolutionary relationships remain an area of
                     scientific research.
                 </p>
+                <div className="mt-12">
+                    <SectionHeading
+                        eyebrow="Evolutionary coexistence"
+                        title="Human Evolution Timeline"
+                        description="Compare the approximate time ranges of different hominin species and discover how their existence overlapped."
+                    />
+
+                    <EvolutionTimeline species={hominins} />
+
+                    <p className="text-xs text-muted mt-4">
+                        Time ranges are approximate and based on available
+                        archaeological and fossil evidence. They do not
+                        necessarily represent the exact emergence or
+                        extinction of each species.
+                    </p>
+                </div>
             </section>
 
             <section id="artefacts" className="scroll-mt-28">
