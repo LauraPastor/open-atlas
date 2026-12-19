@@ -5,6 +5,8 @@ import { prehistoryOverview } from '../content/prehistory/en/overview'
 import { timelineEvents } from '../content/prehistory/en/timeline'
 import PeriodGrid from '../components/educational/periods/PeriodGrid'
 import { periods } from '../content/prehistory/en/periods'
+import EvolutionExplorer from '../components/educational/evolution/EvolutionExplorer'
+import { hominins } from '../content/prehistory/en/hominins'
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import { artefacts } from '../content/prehistory/en/artefacts'
 
@@ -28,6 +30,23 @@ function PrehistoryPage() {
                     description="Explore the major periods that defined prehistoric humanity."
                 />
                 <PeriodGrid periods={periods} basePath="/prehistory" />
+            </section>
+
+            <section id="human-evolution" className="scroll-mt-28">
+                <SectionHeading
+                    eyebrow="Our origins"
+                    title="Human Evolution"
+                    description="Explore the diversity of our evolutionary relatives and the biological and cultural developments that shaped humanity."
+                />
+
+                <EvolutionExplorer species={hominins} />
+
+                <p className="text-sm text-muted leading-relaxed mt-4">
+                    Human evolution is a branching process, not a linear
+                    progression. Several hominin species coexisted, and
+                    their evolutionary relationships remain an area of
+                    scientific research.
+                </p>
             </section>
 
             <section id="artefacts" className="scroll-mt-28">
