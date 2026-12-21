@@ -1,3 +1,4 @@
+import type { ImageAttribution } from "./imageAttribution";
 export interface Hominin {
   id: string;
   name: string;
@@ -9,4 +10,5 @@ export interface Hominin {
   characteristics: string[];
   image: string;
   imageAlt: string;
+  imageAttribution?: ImageAttribution;
 }

@@ -1,3 +1,4 @@
+import type { ImageAttribution } from "./imageAttribution";
 export interface Artefact {
   id: string;
   title: string;
@@ -8,4 +9,5 @@ export interface Artefact {
   description: string;
   image: string;
   imageAlt: string;
+  imageAttribution?: ImageAttribution;
 }

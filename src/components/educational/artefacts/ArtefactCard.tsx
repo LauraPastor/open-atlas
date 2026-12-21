@@ -1,5 +1,6 @@
 import type { Artefact } from '../../../types/artefact'
 import { formatHistoricalDate } from '../../../utils/formatHistoricalDate'
+import ImageCredit from '../../common/ImageCredit'
 
 interface ArtefactCardProps {
     artefact: Artefact
@@ -9,16 +10,19 @@ function ArtefactCard({ artefact }: ArtefactCardProps) {
     return (
         <article className="group border border-line overflow-hidden">
 
-            <div className="aspect-square bg-line/30 overflow-hidden p-6">
-                <img
-                    src={artefact.image}
-                    alt={artefact.imageAlt}
-                    loading="lazy"
-                    className="w-full h-full object-contain
+            <figure>
+                <div className="aspect-square bg-line/30 overflow-hidden p-6">
+                    <img
+                        src={artefact.image}
+                        alt={artefact.imageAlt}
+                        loading="lazy"
+                        className="w-full h-full object-contain
                         transition-transform duration-500
                         group-hover:scale-105"
-                />
-            </div>
+                    />
+                    <ImageCredit attribution={artefact.imageAttribution} />
+                </div>
+            </figure>
 
             <div className="p-6 border-t border-line">
                 <span className="text-accent text-sm font-medium">

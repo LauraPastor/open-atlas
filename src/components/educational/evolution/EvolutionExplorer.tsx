@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Hominin } from '../../../types/hominin'
 import { formatHistoricalDate } from '../../../utils/formatHistoricalDate'
+import ImageCredit from '../../common/ImageCredit'
 
 interface EvolutionExplorerProps {
     species: Hominin[]
@@ -37,14 +38,17 @@ function EvolutionExplorer({ species }: EvolutionExplorerProps) {
 
             <article className="grid lg:grid-cols-2">
 
-                <div className="bg-line/30 aspect-square">
-                    <img
-                        src={selectedSpecies.image}
-                        alt={selectedSpecies.imageAlt}
-                        className="w-full h-full object-contain"
-                        loading="lazy"
-                    />
-                </div>
+                <figure>
+                    <div className="bg-line/30 aspect-square">
+                        <img
+                            src={selectedSpecies.image}
+                            alt={selectedSpecies.imageAlt}
+                            className="w-full h-full object-contain"
+                            loading="lazy"
+                        />
+                        <ImageCredit attribution={selectedSpecies.imageAttribution} />
+                    </div>
+                </figure>
 
                 <div className="p-6 lg:p-10">
 

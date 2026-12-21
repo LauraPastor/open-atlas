@@ -1,4 +1,5 @@
 import type { Artwork } from '../../../types/artwork'
+import ImageCredit from '../../common/ImageCredit'
 
 interface ArtworkCardProps {
     artwork: Artwork
@@ -7,13 +8,15 @@ interface ArtworkCardProps {
 function ArtworkCard({ artwork }: ArtworkCardProps) {
     return (
         <article className="border border-line">
-            <img
-                src={artwork.image}
-                alt={artwork.imageAlt}
-                className="w-full aspect-video object-cover"
-                loading="lazy"
-            />
-
+            <figure>
+                <img
+                    src={artwork.image}
+                    alt={artwork.imageAlt}
+                    className="w-full aspect-video object-cover"
+                    loading="lazy"
+                />
+                <ImageCredit attribution={artwork.imageAttribution} />
+            </figure>
             <div className="p-6">
                 <span className="text-xs uppercase tracking-wider text-accent">
                     {artwork.category}

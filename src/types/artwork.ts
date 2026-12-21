@@ -1,3 +1,4 @@
+import type { ImageAttribution } from "./imageAttribution";
 export interface Artwork {
   id: string;
   title: string;
@@ -8,4 +9,5 @@ export interface Artwork {
   image: string;
   imageAlt: string;
   significance?: string;
+  imageAttribution?: ImageAttribution;
 }
