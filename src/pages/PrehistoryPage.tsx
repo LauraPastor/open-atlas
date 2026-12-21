@@ -37,6 +37,12 @@ function PrehistoryPage() {
                     description="Explore the major periods that defined prehistoric humanity."
                 />
                 <PeriodGrid periods={periods} basePath="/prehistory" />
+                <p className="text-sm text-muted leading-relaxed mt-4">
+                    The dates of prehistoric periods are approximate and vary
+                    considerably between geographical regions. Transitions
+                    between periods were gradual, and different technologies
+                    and ways of life often coexisted.
+                </p>
             </section>
 
             <section id="human-evolution" className="scroll-mt-28">

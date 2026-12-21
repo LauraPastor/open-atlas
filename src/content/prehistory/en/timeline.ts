@@ -58,7 +58,7 @@ export const timelineEvents: TimelineEvent[] = [
     startYear: -3000,
     endYear: -1500,
     description:
-      "A prehistoric megalithic monument in Wiltshire, England, constructed in several stages during the Late Neolithic and Early Bronze Age. Its precise purpose remains debated.",
+      "A prehistoric megalithic monument constructed and modified over many centuries, beginning in the Late Neolithic and continuing into the Early Bronze Age. Its precise purpose remains debated.",
     category: "monument",
     periodId: "period-003",
     image: "/images/prehistory/stonehenge.jpg",

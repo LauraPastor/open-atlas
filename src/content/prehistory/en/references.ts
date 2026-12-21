@@ -2,6 +2,16 @@ import type { Reference } from "../../../types/reference";
 
 export const prehistoryReferences: Reference[] = [
   {
+    id: "lomekwi-discovery",
+    title: "3.3-million-year-old stone tools from Lomekwi 3",
+    author: "Sonia Harmand et al.",
+    category: "academic",
+    description:
+      "The original scientific publication describing the discovery of exceptionally early stone tools in West Turkana, Kenya.",
+    publicationYear: 2015,
+    url: "https://www.nature.com/articles/nature14464",
+  },
+  {
     id: "smithsonian-human-origins",
     title: "Human Origins Program",
     author: "Smithsonian Institution",
@@ -29,13 +39,13 @@ export const prehistoryReferences: Reference[] = [
     publicationYear: 2005,
   },
   {
-    id: "before-the-dawn",
-    title: "Before the Dawn",
-    author: "Nicholas Wade",
+    id: "a-brief-history-of-everyone",
+    title: "A Brief History of Everyone Who Ever Lived",
+    author: "Adam Rutherford",
     category: "book",
     description:
-      "An accessible exploration of human origins and early human migrations through genetics. Some interpretations are debated.",
-    publicationYear: 2006,
+      "An accessible exploration of human genetics, ancestry, evolution and migration, explaining how DNA helps us understand our collective past.",
+    publicationYear: 2016,
   },
   {
     id: "kindred",
