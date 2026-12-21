@@ -1,40 +1,15 @@
 import type { PageSection } from '../../types/section'
-import { useEffect, useState } from 'react'
+import { useActiveSection } from '../../hooks/useActiveSection'
 
 interface SectionNavigationProps {
     sections: PageSection[]
 }
 
 function SectionNavigation({ sections }: SectionNavigationProps) {
+    const activeSection = useActiveSection(sections)
 
-    const [activeSection, setActiveSection] = useState<string | null>(null)
-
-    useEffect(() => {
-        const observer = new IntersectionObserver(
-            (entries) => {
-                entries.forEach((entry) => {
-                    if (entry.isIntersecting) {
-                        setActiveSection(entry.target.id)
-                    }
-                })
-            },
-            {
-                rootMargin: '-25% 0px -65% 0px',
-                threshold: 0,
-            },
-        )
-
-        sections.forEach((section) => {
-            const element = document.getElementById(section.id)
-
-            if (element) {
-                observer.observe(element)
-            }
-        })
-
-        return () => observer.disconnect()
-    }, [sections])
     if (sections.length === 0) return null
+
     return (
         <nav
             aria-label="Page sections"
@@ -45,7 +20,11 @@ function SectionNavigation({ sections }: SectionNavigationProps) {
                     <li key={section.id}>
                         <a
                             href={`#${section.id}`}
-                            aria-current={activeSection === section.id ? 'location' : undefined}
+                            aria-current={
+                                activeSection === section.id
+                                    ? 'location'
+                                    : undefined
+                            }
                             className={`text-sm transition-colors ${activeSection === section.id
                                     ? 'text-accent font-semibold'
                                     : 'text-muted hover:text-accent'
