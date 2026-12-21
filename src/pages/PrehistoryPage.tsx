@@ -10,6 +10,8 @@ import { hominins } from '../content/prehistory/en/hominins'
 import EvolutionTimeline from '../components/educational/evolution/EvolutionTimeline'
 import ComparisonTable from '../components/educational/comparison/ComparisonTable'
 import { neolithicRevolution } from '../content/prehistory/en/neolithicRevolution'
+import ArtworkGallery from '../components/educational/art/ArtworkGallery'
+import { prehistoricArt } from '../content/shared/en/prehistoricArt'
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import { artefacts } from '../content/prehistory/en/artefacts'
 
@@ -83,6 +85,14 @@ function PrehistoryPage() {
                     Not all societies adopted agriculture, and many combined
                     farming with hunting and gathering.
                 </p>
+            </section>
+            <section id="prehistoric-art" className="scroll-mt-28">
+                <SectionHeading
+                    eyebrow="Symbolic expression"
+                    title="Prehistoric Art"
+                    description="Explore the earliest forms of artistic expression, from cave paintings and figurines to monumental architecture."
+                />
+                <ArtworkGallery artworks={prehistoricArt} />
             </section>
 
             <section id="artefacts" className="scroll-mt-28">
