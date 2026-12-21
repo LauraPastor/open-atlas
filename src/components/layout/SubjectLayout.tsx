@@ -7,14 +7,19 @@ import Breadcrumbs from '../common/Breadcrumbs'
 import SectionHeading from '../common/SectionHeading'
 import SubjectHero from '../educational/SubjectHero'
 
+import type { PageSection } from '../../types/section'
+import SectionNavigation from '../common/SectionNavigation'
+
 interface SubjectLayoutProps {
     overview: SubjectOverview
     children: ReactNode
+    sections?: PageSection[]
 }
 
 function SubjectLayout({
     overview,
     children,
+    sections = [],
 }: SubjectLayoutProps) {
     const { t } = useTranslation()
 
@@ -34,7 +39,7 @@ function SubjectLayout({
             />
 
             <SubjectHero overview={overview} />
-
+            <SectionNavigation sections={sections} />
             <section className="border-t border-line py-12">
 
                 <SectionHeading

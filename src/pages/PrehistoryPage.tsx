@@ -1,4 +1,5 @@
 import SubjectLayout from '../components/layout/SubjectLayout'
+import { prehistorySections } from '../content/prehistory/en/sections'
 import SectionHeading from '../components/common/SectionHeading'
 import Timeline from '../components/educational/timeline/Timeline'
 import { prehistoryOverview } from '../content/prehistory/en/overview'
@@ -17,11 +18,12 @@ import { artefacts } from '../content/prehistory/en/artefacts'
 import { prehistoryReferences } from '../content/prehistory/en/references'
 import ReferenceList from '../components/educational/references/ReferenceList'
 
+
 function PrehistoryPage() {
     return (
-        <SubjectLayout overview={prehistoryOverview}>
+        <SubjectLayout overview={prehistoryOverview} sections={prehistorySections}>
 
-            <section id="timeline" className="scroll-mt-28">
+            <section id="timeline" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="Through the ages"
                     title="Prehistory Timeline"
