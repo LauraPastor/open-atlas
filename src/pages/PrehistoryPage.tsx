@@ -8,6 +8,8 @@ import { periods } from '../content/prehistory/en/periods'
 import EvolutionExplorer from '../components/educational/evolution/EvolutionExplorer'
 import { hominins } from '../content/prehistory/en/hominins'
 import EvolutionTimeline from '../components/educational/evolution/EvolutionTimeline'
+import ComparisonTable from '../components/educational/comparison/ComparisonTable'
+import { neolithicRevolution } from '../content/prehistory/en/neolithicRevolution'
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import { artefacts } from '../content/prehistory/en/artefacts'
 
@@ -64,6 +66,23 @@ function PrehistoryPage() {
                         extinction of each species.
                     </p>
                 </div>
+            </section>
+
+            <section id="neolithic-revolution" className="scroll-mt-28">
+                <SectionHeading
+                    eyebrow="The birth of agriculture"
+                    title="The Neolithic Revolution"
+                    description="Discover how the transition from hunting and gathering to agriculture transformed human societies."
+                />
+
+                <ComparisonTable comparison={neolithicRevolution} />
+
+                <p className="text-sm text-muted leading-relaxed mt-4">
+                    The Neolithic Revolution was a gradual process that
+                    occurred independently in different regions of the world.
+                    Not all societies adopted agriculture, and many combined
+                    farming with hunting and gathering.
+                </p>
             </section>
 
             <section id="artefacts" className="scroll-mt-28">
