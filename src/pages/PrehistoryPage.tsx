@@ -14,6 +14,8 @@ import ArtworkGallery from '../components/educational/art/ArtworkGallery'
 import { prehistoricArt } from '../content/shared/en/prehistoricArt'
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import { artefacts } from '../content/prehistory/en/artefacts'
+import { prehistoryReferences } from '../content/prehistory/en/references'
+import ReferenceList from '../components/educational/references/ReferenceList'
 
 function PrehistoryPage() {
     return (
@@ -102,6 +104,15 @@ function PrehistoryPage() {
                     description="Discover archaeological objects associated with the prehistoric periods."
                 />
                 <ArtefactGallery artefacts={artefacts} />
+            </section>
+
+            <section id="references" className="scroll-mt-28">
+                <SectionHeading
+                    eyebrow="Further exploration"
+                    title="References and Recommended Reading"
+                    description="Explore reliable sources and recommended books to deepen your understanding of Prehistory."
+                />
+                <ReferenceList references={prehistoryReferences} />
             </section>
 
         </SubjectLayout>
