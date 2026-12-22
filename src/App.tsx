@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage'
 import PrehistoryPage from './pages/PrehistoryPage'
 import PrehistoryPeriodPage from './pages/PrehistoryPeriodPage'
 import AncientCivilisationsPage from './pages/AncientCivilisationsPage'
+import CivilisationDetailPage from './pages/CivilisationDetailPage'
 import NotFoundPage from './pages/NotFoundPage'
 
 function App() {
@@ -20,8 +21,9 @@ function App() {
           <Route index element={<PrehistoryPage />} />
           <Route path=":periodSlug" element={<PrehistoryPeriodPage />} />
         </Route>
-        <Route path="/ancient-civilisations" >
+        <Route path="ancient-civilisations" >
           <Route index element={<AncientCivilisationsPage />} />
+          <Route path=":civilisationSlug" element={<CivilisationDetailPage />} />
         </Route>
 
         <Route path="*" element={<NotFoundPage />} />
