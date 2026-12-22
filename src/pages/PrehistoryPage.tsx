@@ -32,7 +32,7 @@ function PrehistoryPage() {
                 <Timeline events={timelineEvents} />
             </section>
 
-            <section id="periods" className="scroll-mt-28">
+            <section id="periods" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="Key periods"
                     title="Historical Periods"
@@ -47,7 +47,7 @@ function PrehistoryPage() {
                 </p>
             </section>
 
-            <section id="human-evolution" className="scroll-mt-28">
+            <section id="human-evolution" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="Our origins"
                     title="Human Evolution"
@@ -80,7 +80,7 @@ function PrehistoryPage() {
                 </div>
             </section>
 
-            <section id="neolithic-revolution" className="scroll-mt-28">
+            <section id="neolithic-revolution" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="The birth of agriculture"
                     title="The Neolithic Revolution"
@@ -96,7 +96,7 @@ function PrehistoryPage() {
                     farming with hunting and gathering.
                 </p>
             </section>
-            <section id="prehistoric-art" className="scroll-mt-28">
+            <section id="prehistoric-art" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="Symbolic expression"
                     title="Prehistoric Art"
@@ -105,7 +105,7 @@ function PrehistoryPage() {
                 <ArtworkGallery artworks={prehistoricArt} />
             </section>
 
-            <section id="artefacts" className="scroll-mt-28">
+            <section id="artefacts" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="Material culture"
                     title="Artefacts and Objects"
@@ -114,7 +114,7 @@ function PrehistoryPage() {
                 <ArtefactGallery artefacts={artefacts} />
             </section>
 
-            <section id="references" className="scroll-mt-28">
+            <section id="references" className="scroll-mt-40">
                 <SectionHeading
                     eyebrow="Further exploration"
                     title="References and Recommended Reading"
