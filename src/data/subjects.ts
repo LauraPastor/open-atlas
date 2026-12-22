@@ -11,13 +11,13 @@ export const subjects: Subject[] = [
     id: "ancientCivilisations",
     image: "/images/subjects/ancient-civilisations.jpg",
     path: "/ancient-civilisations",
-    available: false,
+    available: true,
   },
   {
     id: "history",
     image: "/images/subjects/history.jpg",
     path: "/history",
-    available: true,
+    available: false,
   },
   {
     id: "artHistory",
