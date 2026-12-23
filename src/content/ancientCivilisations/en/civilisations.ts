@@ -5,7 +5,7 @@ export const civilisations: Civilisation[] = [
     id: "mesopotamia",
     slug: "mesopotamia",
     title: "Ancient Mesopotamia",
-    startYear: -3500,
+    startYear: -4000,
     endYear: -539,
     region: "Western Asia",
     summary:

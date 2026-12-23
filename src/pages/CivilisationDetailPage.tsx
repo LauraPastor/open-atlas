@@ -4,6 +4,8 @@ import CivilisationLayout from '../components/layout/CivilisationLayout'
 import { civilisations } from '../content/ancientCivilisations/en/civilisations'
 import { civilisationDetails } from '../content/ancientCivilisations/en/details'
 
+import CivilisationPeriods from '../components/educational/civilisations/CivilisationPeriods'
+import SectionHeading from '../components/common/SectionHeading'
 import NotFoundPage from './NotFoundPage'
 
 function CivilisationDetailPage() {
@@ -41,8 +43,18 @@ function CivilisationDetailPage() {
         ...civilisation,
         ...details,
     }
+    const periods = completeCivilisation.periods
 
-    return <CivilisationLayout civilisation={completeCivilisation} />
+    return <CivilisationLayout civilisation={completeCivilisation}>
+        {periods && periods.length > 0 && (<section>
+            <SectionHeading
+                eyebrow='Through the centuries'
+                title='Historical Periods and Kingdoms'
+                description='Explore the succession and coexistence of societies, kingdoms and empires that shaped this civilisation.'
+            />
+            <CivilisationPeriods periods={periods} />
+        </section>)}
+    </CivilisationLayout>
 }
 
 export default CivilisationDetailPage

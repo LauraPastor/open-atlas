@@ -1,3 +1,4 @@
+import type { CivilisationPeriod } from "./civilisationPeriod";
 export interface Civilisation {
   id: string;
   slug: string;
@@ -14,4 +15,5 @@ export interface CivilisationDetails extends Civilisation {
   geography: string;
   achievements: string[];
   legacy: string;
+  periods?: CivilisationPeriod[];
 }
