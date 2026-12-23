@@ -1,11 +1,12 @@
 import { Link, useParams } from 'react-router'
+import SectionHeading from '../components/common/SectionHeading'
 
 import CivilisationLayout from '../components/layout/CivilisationLayout'
 import { civilisations } from '../content/ancientCivilisations/en/civilisations'
 import { civilisationDetails } from '../content/ancientCivilisations/en/details'
 
 import CivilisationPeriods from '../components/educational/civilisations/CivilisationPeriods'
-import SectionHeading from '../components/common/SectionHeading'
+import Timeline from '../components/educational/timeline/Timeline'
 import NotFoundPage from './NotFoundPage'
 
 function CivilisationDetailPage() {
@@ -44,17 +45,31 @@ function CivilisationDetailPage() {
         ...details,
     }
     const periods = completeCivilisation.periods
+    const timelineEvents = completeCivilisation.timelineEvents
 
-    return <CivilisationLayout civilisation={completeCivilisation}>
-        {periods && periods.length > 0 && (<section>
-            <SectionHeading
-                eyebrow='Through the centuries'
-                title='Historical Periods and Kingdoms'
-                description='Explore the succession and coexistence of societies, kingdoms and empires that shaped this civilisation.'
-            />
-            <CivilisationPeriods periods={periods} />
-        </section>)}
-    </CivilisationLayout>
+    return (
+        <CivilisationLayout civilisation={completeCivilisation}>
+            {periods && periods.length > 0 && (
+                <section>
+                    <SectionHeading
+                        eyebrow='Through the centuries'
+                        title='Historical Periods and Kingdoms'
+                        description='Explore the succession and coexistence of societies, kingdoms and empires that shaped this civilisation.'
+                    />
+                    <CivilisationPeriods periods={periods} />
+                </section>)}
+            {(timelineEvents && timelineEvents.length > 0 &&
+                <section>
+                    <SectionHeading
+                        eyebrow="Defining moments"
+                        title="Key Historical Events"
+                        description="Explore the discoveries, achievements and political transformations that shaped this civilisation."
+                    />
+                    <Timeline events={timelineEvents} />
+                </section>
+            )}
+        </CivilisationLayout>
+    )
 }
 
 export default CivilisationDetailPage

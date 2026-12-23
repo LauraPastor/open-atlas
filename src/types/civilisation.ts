@@ -1,4 +1,5 @@
 import type { CivilisationPeriod } from "./civilisationPeriod";
+import type { TimelineEvent } from "./timeline";
 export interface Civilisation {
   id: string;
   slug: string;
@@ -16,4 +17,5 @@ export interface CivilisationDetails extends Civilisation {
   achievements: string[];
   legacy: string;
   periods?: CivilisationPeriod[];
+  timelineEvents?: TimelineEvent[];
 }

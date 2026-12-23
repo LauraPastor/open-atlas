@@ -1,4 +1,5 @@
 import { mesopotamianPeriods } from "../mesopotamia/periods";
+import { mesopotamianTimeline } from "../mesopotamia/timeline";
 export const mesopotamiaDetails = {
   description:
     "Ancient Mesopotamia was not a single unified civilisation but a region that witnessed the rise and fall of numerous societies, kingdoms and empires. The Sumerians established some of the earliest known cities, while the Akkadians, Babylonians and Assyrians developed powerful states that shaped the political and cultural history of Western Asia.",
@@ -21,4 +22,5 @@ export const mesopotamiaDetails = {
     "Mesopotamian societies laid important foundations for urban life, written administration, legal traditions and mathematical knowledge. Their sexagesimal numerical system influenced the divisions of time and angles that we continue to use today.",
 
   periods: mesopotamianPeriods,
+  timelineEvents: mesopotamianTimeline,
 };
