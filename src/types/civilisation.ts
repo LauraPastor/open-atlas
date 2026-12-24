@@ -1,5 +1,6 @@
 import type { CivilisationPeriod } from "./civilisationPeriod";
 import type { TimelineEvent } from "./timeline";
+import type { HistoricalFigure } from "./historicalFigure";
 export interface Civilisation {
   id: string;
   slug: string;
@@ -18,4 +19,5 @@ export interface CivilisationDetails extends Civilisation {
   legacy: string;
   periods?: CivilisationPeriod[];
   timelineEvents?: TimelineEvent[];
+  figures?: HistoricalFigure[];
 }
