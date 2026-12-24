@@ -7,6 +7,7 @@ import { civilisationDetails } from '../content/ancientCivilisations/en/details'
 
 import CivilisationPeriods from '../components/educational/civilisations/CivilisationPeriods'
 import Timeline from '../components/educational/timeline/Timeline'
+import HistoricalFigureGallery from '../components/educational/figures/HistoricalFigureGallery'
 import NotFoundPage from './NotFoundPage'
 
 function CivilisationDetailPage() {
@@ -46,6 +47,7 @@ function CivilisationDetailPage() {
     }
     const periods = completeCivilisation.periods
     const timelineEvents = completeCivilisation.timelineEvents
+    const figures = completeCivilisation.figures
 
     return (
         <CivilisationLayout civilisation={completeCivilisation}>
@@ -66,6 +68,20 @@ function CivilisationDetailPage() {
                         description="Explore the discoveries, achievements and political transformations that shaped this civilisation."
                     />
                     <Timeline events={timelineEvents} />
+                </section>
+            )}
+            {figures && figures.length > 0 && (
+                <section>
+                    <SectionHeading
+                        eyebrow="People who shaped history"
+                        title="Historical Figures"
+                        description="Discover the rulers, intellectuals and influential individuals who shaped the political, cultural and scientific development of this civilisation."
+                    />
+
+                    <HistoricalFigureGallery
+                        figures={figures}
+                        periods={periods ?? []}
+                    />
                 </section>
             )}
         </CivilisationLayout>
