@@ -11,6 +11,8 @@ import HistoricalFigureGallery from '../components/educational/figures/Historica
 import ComparisonTable from '../components/educational/comparison/ComparisonTable'
 import DeityGallery from '../components/educational/mythology/DeityGallery'
 import MythGallery from '../components/educational/mythology/MythGallery'
+import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
+import ArtworkGallery from '../components/educational/art/ArtworkGallery'
 
 import NotFoundPage from './NotFoundPage'
 
@@ -54,6 +56,8 @@ function CivilisationDetailPage() {
     const figures = completeCivilisation.figures
     const socialOrganisation = completeCivilisation.socialOrganisation
     const mythology = completeCivilisation.mythology
+    const artefacts = completeCivilisation.artefacts
+    const artworks = completeCivilisation.artworks
 
     return (
         <CivilisationLayout civilisation={completeCivilisation}>
@@ -128,6 +132,29 @@ function CivilisationDetailPage() {
                             deities={mythology.deities}
                         />
                     </div>
+                </section>
+            )}
+            {artefacts && artefacts.length > 0 && (
+                <section>
+                    <SectionHeading
+                        eyebrow="Material culture"
+                        title="Artefacts"
+                        description="Discover the objects that reveal the technology, knowledge and everyday life of this civilisation."
+                    />
+
+                    <ArtefactGallery artefacts={artefacts} />
+                </section>
+            )}
+
+            {artworks && artworks.length > 0 && (
+                <section>
+                    <SectionHeading
+                        eyebrow="Artistic expression"
+                        title="Artistic Heritage"
+                        description="Explore the artistic traditions, symbolism and monumental architecture of this civilisation."
+                    />
+
+                    <ArtworkGallery artworks={artworks} />
                 </section>
             )}
         </CivilisationLayout>
