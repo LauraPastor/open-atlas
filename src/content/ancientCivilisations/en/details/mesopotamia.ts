@@ -1,6 +1,7 @@
 import { mesopotamianPeriods } from "../mesopotamia/periods";
 import { mesopotamianTimeline } from "../mesopotamia/timeline";
 import { mesopotamianFigures } from "../mesopotamia/figures";
+import { mesopotamianSocialOrganisation } from "../mesopotamia/socialOrganisation";
 export const mesopotamiaDetails = {
   description:
     "Ancient Mesopotamia was not a single unified civilisation but a region that witnessed the rise and fall of numerous societies, kingdoms and empires. The Sumerians established some of the earliest known cities, while the Akkadians, Babylonians and Assyrians developed powerful states that shaped the political and cultural history of Western Asia.",
@@ -25,4 +26,5 @@ export const mesopotamiaDetails = {
   periods: mesopotamianPeriods,
   timelineEvents: mesopotamianTimeline,
   figures: mesopotamianFigures,
+  socialOrganisation: mesopotamianSocialOrganisation,
 };

@@ -8,6 +8,8 @@ import { civilisationDetails } from '../content/ancientCivilisations/en/details'
 import CivilisationPeriods from '../components/educational/civilisations/CivilisationPeriods'
 import Timeline from '../components/educational/timeline/Timeline'
 import HistoricalFigureGallery from '../components/educational/figures/HistoricalFigureGallery'
+import ComparisonTable from '../components/educational/comparison/ComparisonTable'
+
 import NotFoundPage from './NotFoundPage'
 
 function CivilisationDetailPage() {
@@ -48,6 +50,7 @@ function CivilisationDetailPage() {
     const periods = completeCivilisation.periods
     const timelineEvents = completeCivilisation.timelineEvents
     const figures = completeCivilisation.figures
+    const socialOrganisation = completeCivilisation.socialOrganisation
 
     return (
         <CivilisationLayout civilisation={completeCivilisation}>
@@ -82,6 +85,21 @@ function CivilisationDetailPage() {
                         figures={figures}
                         periods={periods ?? []}
                     />
+                </section>
+            )}
+            {socialOrganisation && (
+                <section>
+                    <SectionHeading 
+                        eyebrow="Life in the ancient world"
+                        title="Political and Social Organisation"
+                        description="Explore how ancient societies organised their governments, economies, institutions and everyday life."
+                    />
+                    <ComparisonTable 
+                    comparison={socialOrganisation}
+                    />
+                     <p className="text-sm text-muted leading-relaxed mt-4">
+                    These comparisons describe broad historical patterns. Political institutions, social structures and individual rights varied considerably across periods, cities and social classes.
+                </p>
                 </section>
             )}
         </CivilisationLayout>
