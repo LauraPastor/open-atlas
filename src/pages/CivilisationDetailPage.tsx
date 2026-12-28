@@ -13,8 +13,10 @@ import DeityGallery from '../components/educational/mythology/DeityGallery'
 import MythGallery from '../components/educational/mythology/MythGallery'
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import ArtworkGallery from '../components/educational/art/ArtworkGallery'
+import ReferenceList from '../components/educational/references/ReferenceList'
 
 import NotFoundPage from './NotFoundPage'
+import { mesopotamianReferences } from '../content/ancientCivilisations/en/mesopotamia/references'
 
 function CivilisationDetailPage() {
     const { civilisationSlug } = useParams()
@@ -58,6 +60,7 @@ function CivilisationDetailPage() {
     const mythology = completeCivilisation.mythology
     const artefacts = completeCivilisation.artefacts
     const artworks = completeCivilisation.artworks
+    const references = completeCivilisation.reference
 
     return (
         <CivilisationLayout civilisation={completeCivilisation}>
@@ -155,6 +158,16 @@ function CivilisationDetailPage() {
                     />
 
                     <ArtworkGallery artworks={artworks} />
+                </section>
+            )}
+            {references && references.length > 0 && (
+                <section>
+                    <SectionHeading
+                    eyebrow="Further exploration"
+                    title="References and Recommended Reading"
+                    description="Explore academic resources, museum collections and recommended books to deepen your understanding of this civilisation."
+                    />
+                    <ReferenceList references={mesopotamianReferences} />
                 </section>
             )}
         </CivilisationLayout>

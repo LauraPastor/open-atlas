@@ -5,6 +5,7 @@ import type { Comparison } from "./comparison";
 import type { Mythology } from "./mythology";
 import type { Artefact } from "./artefact";
 import type { Artwork } from "./artwork";
+import type { Reference } from "./reference";
 export interface Civilisation {
   id: string;
   slug: string;
@@ -28,4 +29,5 @@ export interface CivilisationDetails extends Civilisation {
   mythology?: Mythology;
   artefacts?: Artefact[];
   artworks?: Artwork[];
+  reference?: Reference[];
 }
