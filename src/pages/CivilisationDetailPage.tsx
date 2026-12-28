@@ -10,6 +10,7 @@ import Timeline from '../components/educational/timeline/Timeline'
 import HistoricalFigureGallery from '../components/educational/figures/HistoricalFigureGallery'
 import ComparisonTable from '../components/educational/comparison/ComparisonTable'
 import DeityGallery from '../components/educational/mythology/DeityGallery'
+import MythGallery from '../components/educational/mythology/MythGallery'
 
 import NotFoundPage from './NotFoundPage'
 
@@ -105,20 +106,30 @@ function CivilisationDetailPage() {
                 </section>
             )}
            {mythology && (
-    <section>
-        <SectionHeading
-            eyebrow="Gods and sacred traditions"
-            title="Religion and Mythology"
-            description="Explore the religious beliefs, divine figures and mythological traditions of this civilisation."
-        />
+                <section>
+                    <SectionHeading
+                        eyebrow="Gods and sacred traditions"
+                        title="Religion and Mythology"
+                        description="Explore the religious beliefs, divine figures and mythological traditions of this civilisation."
+                    />
 
-        <p className="text-muted leading-relaxed mb-8">
-            {mythology.beliefs}
-        </p>
+                    <p className="text-muted leading-relaxed mb-8">
+                        {mythology.beliefs}
+                    </p>
 
-        <DeityGallery deities={mythology.deities} />
-    </section>
-)}
+                    <DeityGallery deities={mythology.deities} />
+                    <div className="mt-12">
+    <h3 className="font-display text-3xl mb-6">
+        Myths and Legends
+    </h3>
+
+    <MythGallery
+        myths={mythology.myths}
+        deities={mythology.deities}
+    />
+</div>
+                </section>
+            )}
         </CivilisationLayout>
     )
 }
