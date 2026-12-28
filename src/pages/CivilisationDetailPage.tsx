@@ -119,15 +119,15 @@ function CivilisationDetailPage() {
 
                     <DeityGallery deities={mythology.deities} />
                     <div className="mt-12">
-    <h3 className="font-display text-3xl mb-6">
-        Myths and Legends
-    </h3>
+                        <h3 className="font-display text-3xl mb-6">
+                            Myths and Legends
+                        </h3>
 
-    <MythGallery
-        myths={mythology.myths}
-        deities={mythology.deities}
-    />
-</div>
+                        <MythGallery
+                            myths={mythology.myths}
+                            deities={mythology.deities}
+                        />
+                    </div>
                 </section>
             )}
         </CivilisationLayout>
