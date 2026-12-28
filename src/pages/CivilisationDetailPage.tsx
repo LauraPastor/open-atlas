@@ -9,6 +9,7 @@ import CivilisationPeriods from '../components/educational/civilisations/Civilis
 import Timeline from '../components/educational/timeline/Timeline'
 import HistoricalFigureGallery from '../components/educational/figures/HistoricalFigureGallery'
 import ComparisonTable from '../components/educational/comparison/ComparisonTable'
+import DeityGallery from '../components/educational/mythology/DeityGallery'
 
 import NotFoundPage from './NotFoundPage'
 
@@ -51,6 +52,7 @@ function CivilisationDetailPage() {
     const timelineEvents = completeCivilisation.timelineEvents
     const figures = completeCivilisation.figures
     const socialOrganisation = completeCivilisation.socialOrganisation
+    const mythology = completeCivilisation.mythology
 
     return (
         <CivilisationLayout civilisation={completeCivilisation}>
@@ -102,6 +104,21 @@ function CivilisationDetailPage() {
                 </p>
                 </section>
             )}
+           {mythology && (
+    <section>
+        <SectionHeading
+            eyebrow="Gods and sacred traditions"
+            title="Religion and Mythology"
+            description="Explore the religious beliefs, divine figures and mythological traditions of this civilisation."
+        />
+
+        <p className="text-muted leading-relaxed mb-8">
+            {mythology.beliefs}
+        </p>
+
+        <DeityGallery deities={mythology.deities} />
+    </section>
+)}
         </CivilisationLayout>
     )
 }
