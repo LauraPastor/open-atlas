@@ -2,6 +2,7 @@ import type { CivilisationPeriod } from "./civilisationPeriod";
 import type { TimelineEvent } from "./timeline";
 import type { HistoricalFigure } from "./historicalFigure";
 import type { Comparison } from "./comparison";
+import type { Mythology } from "./mythology";
 export interface Civilisation {
   id: string;
   slug: string;
@@ -22,4 +23,5 @@ export interface CivilisationDetails extends Civilisation {
   timelineEvents?: TimelineEvent[];
   figures?: HistoricalFigure[];
   socialOrganisation?: Comparison;
+  mythology?: Mythology;
 }
