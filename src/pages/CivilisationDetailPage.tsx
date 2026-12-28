@@ -15,8 +15,8 @@ import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery
 import ArtworkGallery from '../components/educational/art/ArtworkGallery'
 import ReferenceList from '../components/educational/references/ReferenceList'
 
+import type { PageSection } from '../types/section'
 import NotFoundPage from './NotFoundPage'
-import { mesopotamianReferences } from '../content/ancientCivilisations/en/mesopotamia/references'
 
 function CivilisationDetailPage() {
     const { civilisationSlug } = useParams()
@@ -60,12 +60,51 @@ function CivilisationDetailPage() {
     const mythology = completeCivilisation.mythology
     const artefacts = completeCivilisation.artefacts
     const artworks = completeCivilisation.artworks
-    const references = completeCivilisation.reference
+    const references = completeCivilisation.references
+    const sections: PageSection[] = [
+        { id: 'overview', label: 'Overview' },
+        { id: 'geography', label: 'Geography' },
+        { id: 'achievements', label: 'Achievements' },
+    ]
+
+    if (periods?.length) {
+        sections.push({ id: 'periods', label: 'Periods' })
+    }
+
+    if (timelineEvents?.length) {
+        sections.push({ id: 'timeline', label: 'Timeline' })
+    }
+
+    if (figures?.length) {
+        sections.push({ id: 'figures', label: 'Historical Figures' })
+    }
+
+    if (socialOrganisation) {
+        sections.push({ id: 'social-organisation', label: 'Society' })
+    }
+
+    if (mythology) {
+        sections.push({ id: 'mythology', label: 'Religion & Mythology' })
+    }
+
+    if (artefacts?.length) {
+        sections.push({ id: 'artefacts', label: 'Artefacts' })
+    }
+
+    if (artworks?.length) {
+        sections.push({ id: 'artworks', label: 'Art' })
+    }
+
+    if (references?.length) {
+        sections.push({ id: 'references', label: 'References' })
+    }
+
+    sections.push({ id: 'legacy', label: 'Legacy' })
 
     return (
-        <CivilisationLayout civilisation={completeCivilisation}>
+        <CivilisationLayout civilisation={completeCivilisation} sections={sections}>
             {periods && periods.length > 0 && (
-                <section>
+                <section id="periods" className="scroll-mt-40">
                     <SectionHeading
                         eyebrow='Through the centuries'
                         title='Historical Periods and Kingdoms'
@@ -74,7 +113,7 @@ function CivilisationDetailPage() {
                     <CivilisationPeriods periods={periods} />
                 </section>)}
             {(timelineEvents && timelineEvents.length > 0 &&
-                <section>
+                <section id="timeline" className='scroll-mt-40' >
                     <SectionHeading
                         eyebrow="Defining moments"
                         title="Key Historical Events"
@@ -84,7 +123,7 @@ function CivilisationDetailPage() {
                 </section>
             )}
             {figures && figures.length > 0 && (
-                <section>
+                <section id="figures" className="scroll-mt-40">
                     <SectionHeading
                         eyebrow="People who shaped history"
                         title="Historical Figures"
@@ -98,7 +137,7 @@ function CivilisationDetailPage() {
                 </section>
             )}
             {socialOrganisation && (
-                <section>
+                <section id="social-organisation" className="scroll-mt-40">
                     <SectionHeading 
                         eyebrow="Life in the ancient world"
                         title="Political and Social Organisation"
@@ -113,7 +152,7 @@ function CivilisationDetailPage() {
                 </section>
             )}
            {mythology && (
-                <section>
+                <section id="mythology" className="scroll-mt-40">
                     <SectionHeading
                         eyebrow="Gods and sacred traditions"
                         title="Religion and Mythology"
@@ -138,7 +177,7 @@ function CivilisationDetailPage() {
                 </section>
             )}
             {artefacts && artefacts.length > 0 && (
-                <section>
+               <section id="artefacts" className="scroll-mt-40">
                     <SectionHeading
                         eyebrow="Material culture"
                         title="Artefacts"
@@ -150,7 +189,7 @@ function CivilisationDetailPage() {
             )}
 
             {artworks && artworks.length > 0 && (
-                <section>
+                <section id="artworks" className="scroll-mt-40">
                     <SectionHeading
                         eyebrow="Artistic expression"
                         title="Artistic Heritage"
@@ -161,13 +200,13 @@ function CivilisationDetailPage() {
                 </section>
             )}
             {references && references.length > 0 && (
-                <section>
+                <section id="references" className="scroll-mt-40">
                     <SectionHeading
                     eyebrow="Further exploration"
                     title="References and Recommended Reading"
                     description="Explore academic resources, museum collections and recommended books to deepen your understanding of this civilisation."
                     />
-                    <ReferenceList references={mesopotamianReferences} />
+                    <ReferenceList references={references} />
                 </section>
             )}
         </CivilisationLayout>

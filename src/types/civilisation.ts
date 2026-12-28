@@ -29,5 +29,5 @@ export interface CivilisationDetails extends Civilisation {
   mythology?: Mythology;
   artefacts?: Artefact[];
   artworks?: Artwork[];
-  reference?: Reference[];
+  references?: Reference[];
 }

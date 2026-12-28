@@ -34,5 +34,5 @@ export const mesopotamiaDetails = {
   mythology: mesopotamianMythology,
   artefacts: mesopotamianArtefacts,
   artworks: mesopotamianArtworks,
-  reference: mesopotamianReferences,
+  references: mesopotamianReferences,
 };
