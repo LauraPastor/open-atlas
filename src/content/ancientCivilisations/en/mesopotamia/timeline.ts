@@ -103,4 +103,31 @@ export const mesopotamianTimeline: TimelineEvent[] = [
     category: "event",
     periodId: "neo-babylonian",
   },
+  {
+    id: 'fall-of-ur',
+    title: 'Fall of Ur',
+    startYear: -2004,
+    description:
+        'The fall of Ur to Elamite forces brought the Third Dynasty of Ur to an end, leading to renewed political fragmentation in southern Mesopotamia.',
+    category: 'event',
+    periodId: 'ur-iii',
+},
+{
+    id: 'hittite-sack-of-babylon',
+    title: 'Hittite Sack of Babylon',
+    startYear: -1595,
+    description:
+        'A Hittite raid on Babylon ended the First Dynasty of Babylon and marked the transition towards the Middle Babylonian period.',
+    category: 'event',
+    periodId: 'old-babylonian',
+},
+{
+    id: 'end-of-kassite-dynasty',
+    title: 'End of the Kassite Dynasty',
+    startYear: -1155,
+    description:
+        'Conflict with Elam brought centuries of Kassite rule in Babylonia to an end.',
+    category: 'event',
+    periodId: 'kassite',
+},
 ];

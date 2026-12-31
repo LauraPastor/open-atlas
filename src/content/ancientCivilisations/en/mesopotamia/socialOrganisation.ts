@@ -7,17 +7,17 @@ export const mesopotamianSocialOrganisation: Comparison = {
       id: "government",
       aspect: "Government",
       values: [
-        "Independent city-states governed by local rulers",
+        "Predominantly independent city-states governed by local rulers",
         "Centralised territorial empire",
         "Monarchy with centralised royal administration",
-        "Monarchy with an extensive provincial administration",
+        "Monarchy that developed an extensive imperial and provincial administration",
       ],
     },
     {
       id: "political-authority",
       aspect: "Political authority",
       values: [
-        "Closely connected to temples and religious institutions",
+        "Political authority shared and negotiated between rulers, temples and religious institutions",
         "Imperial authority supported by local governors",
         "Royal authority legitimised by the gods",
         "Royal authority closely associated with the god Ashur",
@@ -29,7 +29,7 @@ export const mesopotamianSocialOrganisation: Comparison = {
       values: [
         "Rulers, priests, officials, merchants, artisans, farmers and enslaved people",
         "Royal elites, administrators, soldiers, workers and enslaved people",
-        "Royal elites, free citizens, dependent people and enslaved people",
+        "Royal elites, free people, dependent people and enslaved people",
         "Royal elites, officials, military personnel, merchants, farmers and enslaved people",
       ],
     },

@@ -64,4 +64,13 @@ export const mesopotamianReferences: Reference[] = [
     description:
       "A collection of Mesopotamian literary texts, including creation myths, flood narratives and stories about gods and heroes.",
   },
+  {
+    id: 'met-mesopotamia-first-millennium',
+    title: 'Mesopotamia, 1000 BCE–1 CE',
+    author: 'The Metropolitan Museum of Art',
+    category: 'museum',
+    description:
+        'A historical and artistic overview of Mesopotamia during the first millennium BCE, including the Assyrian, Babylonian and Persian empires.',
+    url: 'https://www.metmuseum.org/toah/ht/04/wam',
+  },
 ];
