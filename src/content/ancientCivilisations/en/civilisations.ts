@@ -67,11 +67,11 @@ export const civilisations: Civilisation[] = [
     title: "Ancient India",
     startYear: -3300,
     endYear: 550,
-    region: "Southern Asia",
+    region: "South Asia",
     summary:
-      "From the Indus Valley Civilisation to the Maurya and Gupta empires, ancient India developed influential religious traditions, philosophical schools and achievements in mathematics, medicine and urban planning.",
+      "From the planned cities of the Indus Valley to the Mauryan and Gupta empires, Ancient India developed influential religious traditions, philosophical systems, scientific knowledge and artistic achievements.",
     image: "/images/ancient-civilisations/india.jpg",
-    imageAlt: "Archaeological remains of the Indus Valley Civilisation",
+    imageAlt: "Archaeological remains of Ancient India",
   },
   {
     id: "persia",
