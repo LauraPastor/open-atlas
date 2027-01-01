@@ -5,9 +5,10 @@ import RangeTimeline from '../timeline/RangeTimeline';
 
 interface CivilisationPeriodsProps {
   periods: CivilisationPeriod[];
+  interval?: number;
 }
 
-function CivilisationPeriods({ periods }: CivilisationPeriodsProps) {
+function CivilisationPeriods({ periods, interval = 500, }: CivilisationPeriodsProps) {
   const ranges: TimelineRange[] = periods.map((period) => ({
     id: period.id,
     title: period.title,
@@ -18,7 +19,7 @@ function CivilisationPeriods({ periods }: CivilisationPeriodsProps) {
 
   return (
     <div className='space-y-6'>
-      <RangeTimeline ranges={ranges} interval={500} label='Period' />
+      <RangeTimeline ranges={ranges} interval={interval} label='Period' />
       <p className='text-sm text-muted leading-relaxed mt-4'>
         Dates are approximate and broadly follow the Middle Chronology. Several
         kingdoms and empires coexisted, and their political and cultural
