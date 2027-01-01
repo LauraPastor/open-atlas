@@ -4,6 +4,7 @@ import type {
 } from '../../../../types/civilisation'
 import { indianPeriods } from '../india/periods'
 import { indianTimeline } from '../india/timeline'
+import { indianFigures } from '../india/figures'
 
 export const indiaDetails = {
   description:
@@ -30,4 +31,5 @@ export const indiaDetails = {
     references: [],
     periods: indianPeriods,
     timelineEvents: indianTimeline,
+    figures: indianFigures,
 } satisfies Omit<CivilisationDetails, keyof Civilisation>;
