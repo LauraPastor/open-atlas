@@ -17,6 +17,9 @@ const filteredFigures =
         : figures.filter(
             (figure) => figure.periodId === selectedPeriod,
         )
+const availablePeriods = periods.filter(period =>
+    figures.some(figure => figure.periodId === period.id)
+)
     return (
      <div className="space-y-6">
             <label className="flex flex-col gap-2 max-w-xs">
@@ -33,7 +36,7 @@ const filteredFigures =
                 >
                     <option value="all">All periods</option>
 
-                    {periods.map((period) => (
+                    {availablePeriods.map((period) => (
                         <option key={period.id} value={period.id}>
                             {period.title}
                         </option>
