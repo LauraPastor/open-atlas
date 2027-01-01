@@ -2,6 +2,9 @@ import type {
     Civilisation,
     CivilisationDetails,
 } from '../../../../types/civilisation'
+import { indianPeriods } from '../india/periods'
+import { indianTimeline } from '../india/timeline'
+
 export const indiaDetails = {
   description:
     "Ancient India encompasses a diverse collection of societies, kingdoms and empires that developed across the Indian subcontinent. Its early urban history is associated with the Indus Valley Civilisation, followed by the development of Vedic traditions, regional states and major empires. The Mauryan and Gupta periods witnessed significant political, intellectual, religious and artistic developments, alongside flourishing regional cultures.",
@@ -25,4 +28,6 @@ export const indiaDetails = {
   legacy:
     "Ancient Indian societies profoundly influenced the religious, philosophical, scientific and artistic development of Asia and the wider world. Hinduism, Buddhism and Jainism remain living traditions, while Indian contributions to mathematics, astronomy, medicine, literature and architecture continued to develop throughout subsequent centuries.",
     references: [],
-}satisfies Omit<CivilisationDetails, keyof Civilisation>;
+    periods: indianPeriods,
+    timelineEvents: indianTimeline,
+} satisfies Omit<CivilisationDetails, keyof Civilisation>;
