@@ -40,7 +40,7 @@ function RangeTimeline({
 
     return (
         <div className="border border-line p-6 overflow-x-auto">
-            <div className="min-w-[900px]">
+            <div className="min-w-225">
                 <div className="grid grid-cols-[220px_1fr] gap-6 mb-8">
                     <span className="text-sm text-muted">
                         {label}
