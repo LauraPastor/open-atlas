@@ -25,7 +25,7 @@ function ComparisonTable({ comparison }: ComparisonTableProps) {
                         ))}
                     </tr>
                 </thead>
-
+               
                 <tbody>
                     {comparison.rows.map((row) => (
                         <tr
@@ -41,16 +41,27 @@ function ComparisonTable({ comparison }: ComparisonTableProps) {
 
                             {row.values.map((value, index) => (
                                 <td
-                                    key={index}
+                                    key={comparison.columns[index]}
                                     className="p-5 text-sm text-muted leading-relaxed"
                                 >
                                     {value}
                                 </td>
                             ))}
                         </tr>
+                        
                     ))}
                 </tbody>
+                  {comparison.note && (
+                    <tfoot className="bg-line/50 border-t border-line">
+                        <tr>
+                            <td colSpan={comparison.columns.length + 1} className="p-5 text-sm text-muted">
+                                {comparison.note}
+                            </td>
+                        </tr>
+                    </tfoot>
+                )}
             </table>
+           
         </div>
     )
 }

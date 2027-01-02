@@ -2,6 +2,7 @@ import type { Comparison } from "../../../../types/comparison";
 
 export const mesopotamianSocialOrganisation: Comparison = {
   columns: ["Sumerians", "Akkadians", "Babylonians", "Assyrians"],
+  note: "These comparisons describe broad historical patterns. Mesopotamian societies shared many cultural traditions, while political institutions, social structures and individual rights varied across periods, cities and social classes.",
   rows: [
     {
       id: "government",

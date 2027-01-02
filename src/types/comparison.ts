@@ -7,4 +7,5 @@ export interface ComparisonRow {
 export interface Comparison {
   columns: string[];
   rows: ComparisonRow[];
+  note?: string;
 }

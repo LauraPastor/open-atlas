@@ -146,13 +146,6 @@ function CivilisationDetailPage() {
                     <ComparisonTable 
                     comparison={socialOrganisation}
                     />
-                     <p className="text-sm text-muted leading-relaxed mt-4">
-                    These comparisons describe broad historical patterns.
-                    Mesopotamian societies shared many cultural traditions,
-                    while political institutions, social structures and
-                    individual rights varied across periods, cities and
-                    social classes.
-                </p>
                 </section>
             )}
            {mythology && (
