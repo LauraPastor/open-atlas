@@ -11,6 +11,11 @@ import HistoricalFigureGallery from '../components/educational/figures/Historica
 import ComparisonTable from '../components/educational/comparison/ComparisonTable'
 import DeityGallery from '../components/educational/mythology/DeityGallery'
 import MythGallery from '../components/educational/mythology/MythGallery'
+
+import ReligiousTraditionGallery from '../components/educational/mythology/ReligiousTraditionGallery'
+import PhilosophicalConceptGallery from '../components/educational/philosophy/PhilosophicalConceptGallery'
+import SacredTextGallery from '../components/educational/mythology/SacredTextGallery'
+
 import ArtefactGallery from '../components/educational/artefacts/ArtefactGallery'
 import ArtworkGallery from '../components/educational/art/ArtworkGallery'
 import ReferenceList from '../components/educational/references/ReferenceList'
@@ -148,31 +153,81 @@ function CivilisationDetailPage() {
                     />
                 </section>
             )}
-           {mythology && (
-                <section id="mythology" className="scroll-mt-40">
-                    <SectionHeading
-                        eyebrow="Gods and sacred traditions"
-                        title="Religion and Mythology"
-                        description="Explore the religious beliefs, divine figures and mythological traditions of this civilisation."
-                    />
+          {mythology && (
+    <section id="mythology" className="scroll-mt-40 space-y-10">
+        <SectionHeading
+            title="Religion, Philosophy and Mythology"
+        />
 
-                    <p className="text-muted leading-relaxed mb-8">
-                        {mythology.beliefs}
-                    </p>
+        <p className="text-muted leading-relaxed">
+            {mythology.beliefs}
+        </p>
 
-                    <DeityGallery deities={mythology.deities} />
-                    <div className="mt-12">
-                        <h3 className="font-display text-3xl mb-6">
-                            Myths and Legends
-                        </h3>
+        {!!mythology.traditions?.length && (
+            <div className="space-y-6">
+                <h3 className="font-display text-2xl">
+                    Religious Traditions
+                </h3>
 
-                        <MythGallery
-                            myths={mythology.myths}
-                            deities={mythology.deities}
-                        />
-                    </div>
-                </section>
-            )}
+                <ReligiousTraditionGallery
+                    traditions={mythology.traditions}
+                />
+            </div>
+        )}
+
+        {!!mythology.concepts?.length && (
+            <div className="space-y-6">
+                <h3 className="font-display text-2xl">
+                    Philosophical Concepts
+                </h3>
+
+                <PhilosophicalConceptGallery
+                    key={civilisation.id}
+                    concepts={mythology.concepts}
+                />
+            </div>
+        )}
+
+        {mythology.deities.length > 0 && (
+            <div className="space-y-6">
+                <h3 className="font-display text-2xl">
+                    Deities
+                </h3>
+
+                <DeityGallery
+                    key={civilisation.id}
+                    deities={mythology.deities}
+                    searchable={mythology.deities.length > 10}
+                />
+            </div>
+        )}
+
+        {!!mythology.sacredTexts?.length && (
+            <div className="space-y-6">
+                <h3 className="font-display text-2xl">
+                    Sacred Texts
+                </h3>
+
+                <SacredTextGallery
+                    texts={mythology.sacredTexts}
+                />
+            </div>
+        )}
+
+        {mythology.myths.length > 0 && (
+            <div className="space-y-6">
+                <h3 className="font-display text-2xl">
+                    Myths and Legends
+                </h3>
+
+                <MythGallery
+                    myths={mythology.myths}
+                    deities={mythology.deities}
+                />
+            </div>
+        )}
+    </section>
+)}
             {artefacts && artefacts.length > 0 && (
                <section id="artefacts" className="scroll-mt-40">
                     <SectionHeading
