@@ -6,6 +6,7 @@ import { indianPeriods } from '../india/periods'
 import { indianTimeline } from '../india/timeline'
 import { indianFigures } from '../india/figures'
 import { indianSocialOrganisation } from '../india/socialOrganisation'
+import { indianMythology } from '../india/mythology'
 
 export const indiaDetails = {
   description:
@@ -34,4 +35,5 @@ export const indiaDetails = {
     timelineEvents: indianTimeline,
     figures: indianFigures,
     socialOrganisation: indianSocialOrganisation,
+    mythology: indianMythology,
 } satisfies Omit<CivilisationDetails, keyof Civilisation>;
